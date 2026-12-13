@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="es" data-texto="100" data-vision="normal" data-contraste="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accesibilidad — Ruta Paraguaya</title>
+  <meta name="description" content="Ruta Paraguaya: destinos, itinerarios, gastronomía y festivales para recorrer el Paraguay.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/estilos.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="marca" href="index.html" aria-label="Ruta Paraguaya, ir al inicio">
+        <img src="static/img/logo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">Ruta <strong>Paraguaya</strong></span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="destinos.html" >Destinos</a></li>
+          <li><a href="itinerarios.html" >Itinerarios</a></li>
+          <li><a href="gastronomia.html" >Gastronomía</a></li>
+          <li><a href="festivales.html" >Festivales</a></li>
+          <li><a href="accesibilidad.html" aria-current="page">Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <div class="a11y">
+  <button type="button" id="a11y-toggle" class="btn btn-secundario" aria-expanded="false" aria-controls="a11y-panel">
+    <span aria-hidden="true">◎</span> Accesibilidad
+  </button>
+
+  <div id="a11y-panel" class="a11y-panel" hidden>
+    <h2 class="a11y-titulo">Opciones de accesibilidad</h2>
+
+    <fieldset class="a11y-grupo">
+      <legend>Tamaño del texto</legend>
+      <div class="a11y-botones" role="group" aria-label="Tamaño del texto">
+        <button type="button" class="a11y-opcion" data-texto="100" aria-pressed="true" aria-label="Tamaño normal, 100 por ciento">A</button>
+        <button type="button" class="a11y-opcion" data-texto="112.5" aria-pressed="false" aria-label="Tamaño mediano, 112,5 por ciento">A+</button>
+        <button type="button" class="a11y-opcion" data-texto="125" aria-pressed="false" aria-label="Tamaño grande, 125 por ciento">A++</button>
+        <button type="button" class="a11y-opcion" data-texto="150" aria-pressed="false" aria-label="Tamaño muy grande, 150 por ciento">A+++</button>
+      </div>
+    </fieldset>
+
+    <div class="a11y-grupo">
+      <label for="vision">Visión del color</label>
+      <select id="vision">
+        <option value="normal">Colores estándar</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+      <p class="a11y-subtitulo">Vista previa de las categorías</p>
+      <ul class="a11y-preview">
+        <li><span class="chip chip--1"><span class="chip-icono" aria-hidden="true">🏙️</span> Asunción</span></li>
+        <li><span class="chip chip--2"><span class="chip-icono" aria-hidden="true">🌄</span> Oriental</span></li>
+        <li><span class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌵</span> Chaco</span></li>
+        <li><span class="chip chip--4"><span class="chip-icono" aria-hidden="true">🌊</span> Sur</span></li>
+      </ul>
+      <p class="a11y-nota">Cambia el color; el ícono y el texto se mantienen.</p>
+    </div>
+
+    <div class="a11y-grupo">
+      <label class="a11y-check">
+        <input type="checkbox" id="alto-contraste"> Alto contraste
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="espaciado"> Más espaciado entre letras y líneas
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="menos-movimiento"> Reducir movimiento
+        <span class="a11y-pulso" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <button type="button" class="btn btn-secundario a11y-reset" id="a11y-reset">Restablecer</button>
+    <p id="a11y-resumen" class="a11y-resumen">Texto 100 % · Paleta estándar · Contraste normal</p>
+  </div>
+
+  <p id="a11y-status" class="sr-only" role="status" aria-live="polite"></p>
+</div>
+        <a class="btn btn-primario" href="registro.html" >Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    
+<section class="contenedor seccion">
+  <h1>Accesibilidad</h1>
+  <p class="intro">
+    Este sitio se pensó para que todas las personas puedan usarlo. Desde el botón
+    <strong>Accesibilidad</strong>, en cualquier página, podés cambiar el tamaño del texto,
+    la paleta para daltonismo, el contraste y el espaciado.
+  </p>
+
+  <h2>Qué podés ajustar</h2>
+  <div class="grid-2">
+    <article class="tarjeta">
+      <p class="chip chip--1"><span class="chip-icono" aria-hidden="true">🔤</span> Lectura</p>
+      <h3>Tamaño del texto</h3>
+      <p>
+        Cuatro niveles: 100 %, 112,5 %, 125 % y 150 %. El sitio está construido en
+        unidades relativas, así que todo el contenido crece junto y se adapta sin romper
+        el diseño.
+      </p>
+    </article>
+    <article class="tarjeta">
+      <p class="chip chip--2"><span class="chip-icono" aria-hidden="true">🎨</span> Color</p>
+      <h3>Visión del color</h3>
+      <p>
+        Tres paletas pensadas para deuteranopia, protanopia y tritanopia, además de la
+        paleta estándar. El color nunca es lo único que informa: cada categoría lleva
+        <strong>color + ícono + texto</strong>.
+      </p>
+    </article>
+    <article class="tarjeta">
+      <p class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌗</span> Contraste</p>
+      <h3>Alto contraste</h3>
+      <p>
+        Fondo negro, texto blanco y amarillo, enlaces subrayados y foco reforzado. Pensado
+        para baja visión y para pantallas con mucho reflejo.
+      </p>
+    </article>
+    <article class="tarjeta">
+      <p class="chip chip--4"><span class="chip-icono" aria-hidden="true">↔️</span> Comodidad</p>
+      <h3>Espaciado y movimiento</h3>
+      <p>
+        Podés ampliar el espacio entre letras y líneas (WCAG 1.4.12) y reducir las
+        animaciones. El sitio también respeta la preferencia del sistema
+        <code>prefers-reduced-motion</code>.
+      </p>
+    </article>
+  </div>
+
+  <h2>Atajos de teclado</h2>
+  <div class="tabla-scroll">
+    <table class="tabla">
+      <caption>Atajos disponibles en todas las páginas</caption>
+      <thead>
+        <tr>
+          <th scope="col">Atajo</th>
+          <th scope="col">Acción</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <th scope="row"><kbd>Alt + M</kbd></th>
+            <td>Llevar el foco a la navegación principal</td>
+          </tr>
+        
+          <tr>
+            <th scope="row"><kbd>Alt + A</kbd></th>
+            <td>Abrir o cerrar el panel de accesibilidad</td>
+          </tr>
+        
+          <tr>
+            <th scope="row"><kbd>Alt + R</kbd></th>
+            <td>Ir al formulario de registro</td>
+          </tr>
+        
+          <tr>
+            <th scope="row"><kbd>Esc</kbd></th>
+            <td>Cerrar el panel de accesibilidad</td>
+          </tr>
+        
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Criterios WCAG 2.2 AA aplicados</h2>
+  <div class="tabla-scroll">
+    <table class="tabla">
+      <caption>Criterios, dónde se aplican y cómo se probaron</caption>
+      <thead>
+        <tr>
+          <th scope="col">Criterio</th>
+          <th scope="col">Dónde se aplica</th>
+          <th scope="col">Cómo se probó</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">1.1.1 Contenido no textual</th><td>Logo e íconos</td><td>Texto alternativo vacío en elementos decorativos y revisión con axe</td></tr>
+        <tr><th scope="row">1.3.1 Información y relaciones</th><td>Todas las páginas</td><td>HTML semántico (header, nav, main, footer, listas y tablas)</td></tr>
+        <tr><th scope="row">1.4.3 Contraste mínimo</th><td>Texto y botones</td><td>Verificación de ratio ≥ 4,5:1 en modo normal, daltonismo y alto contraste</td></tr>
+        <tr><th scope="row">1.4.4 Cambio de tamaño del texto</th><td>Barra de accesibilidad</td><td>Cuatro niveles hasta 150 % en panel y hasta 200 % con zoom del navegador</td></tr>
+        <tr><th scope="row">1.4.11 Contraste de elementos no textuales</th><td>Bordes, íconos y foco</td><td>Revisión visual, ratios ≥ 3:1 y axe</td></tr>
+        <tr><th scope="row">1.4.12 Espaciado del texto</th><td>Opción de espaciado</td><td>Interletra 0,12 em, entre palabras 0,16 em e interlínea 1,9</td></tr>
+        <tr><th scope="row">2.1.1 Teclado</th><td>Todas las páginas</td><td>Recorrido completo con Tab y Shift+Tab</td></tr>
+        <tr><th scope="row">2.4.3 Orden del foco</th><td>Formulario y panel</td><td>Orden lógico verificado con teclado</td></tr>
+        <tr><th scope="row">2.4.7 Foco visible</th><td>Todos los controles</td><td>Contorno de 3 px con desplazamiento</td></tr>
+        <tr><th scope="row">2.5.8 Tamaño del objetivo (mínimo)</th><td>Botones, filtros y enlaces</td><td>Objetivos ≥ 24 × 24 px; controles principales ≥ 44 × 44 px</td></tr>
+        <tr><th scope="row">3.3.1 Identificación de errores</th><td>Formulario de registro</td><td>Resumen <code>role="alert"</code>, ícono, texto y <code>aria-describedby</code></td></tr>
+        <tr><th scope="row">3.3.2 Etiquetas o instrucciones</th><td>Formulario de registro</td><td>Etiquetas visibles y ayudas contextuales vinculadas</td></tr>
+        <tr><th scope="row">4.1.2 Nombre, función, valor</th><td>Panel de accesibilidad</td><td>Botones con <code>aria-pressed</code>, <code>aria-expanded</code> y estado anunciado</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Declaración de accesibilidad</h2>
+  <p>
+    Este sitio se diseñó para cumplir con las <strong>Pautas de Accesibilidad para el
+    Contenido Web (WCAG) 2.2, nivel AA</strong>. La última revisión se realizó en
+    noviembre de 2026 con pruebas automáticas (axe-core, pa11y y Lighthouse) y pruebas
+    manuales con teclado, zoom al 200 % y ancho de 320 px. Las pruebas con personas con
+    discapacidad y lectores de pantalla reales quedan previstas como trabajo futuro.
+  </p>
+  <p>
+    Proyecto académico de la materia 344 — Interacción Humano-Computadora (UAA, 2026). Si
+    encontrás una barrera de accesibilidad, podés reportarla al equipo docente o a los
+    integrantes del grupo indicando la página y el problema detectado.
+  </p>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <p class="footer-marca">Ruta <strong>Paraguaya</strong></p>
+        <p class="footer-texto">Turismo interno para descubrir el país de punta a punta.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <ul class="footer-lista">
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="itinerarios.html">Itinerarios</a></li>
+          <li><a href="gastronomia.html">Gastronomía</a></li>
+          <li><a href="festivales.html">Festivales</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-titulo">Accesibilidad</p>
+        <p class="footer-texto">Este sitio sigue las pautas WCAG 2.2 nivel AA. <a href="accesibilidad.html">Conocé cómo</a>.</p>
+      </div>
+    </div>
+    <div class="contenedor footer-creditos">
+      <p>Trabajo práctico final de Interacción Humano-Computadora · UAA · 2026</p>
+      <p>Iconografía vectorial propia (SVG) y datos turísticos de referencia aproximada.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/accesibilidad.js" defer></script>
+  
+</body>
+</html>

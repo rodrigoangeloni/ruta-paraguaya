@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es" data-texto="100" data-vision="normal" data-contraste="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Festivales — Ruta Paraguaya</title>
+  <meta name="description" content="Ruta Paraguaya: destinos, itinerarios, gastronomía y festivales para recorrer el Paraguay.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/estilos.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="marca" href="index.html" aria-label="Ruta Paraguaya, ir al inicio">
+        <img src="static/img/logo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">Ruta <strong>Paraguaya</strong></span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="destinos.html" >Destinos</a></li>
+          <li><a href="itinerarios.html" >Itinerarios</a></li>
+          <li><a href="gastronomia.html" >Gastronomía</a></li>
+          <li><a href="festivales.html" aria-current="page">Festivales</a></li>
+          <li><a href="accesibilidad.html" >Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <div class="a11y">
+  <button type="button" id="a11y-toggle" class="btn btn-secundario" aria-expanded="false" aria-controls="a11y-panel">
+    <span aria-hidden="true">◎</span> Accesibilidad
+  </button>
+
+  <div id="a11y-panel" class="a11y-panel" hidden>
+    <h2 class="a11y-titulo">Opciones de accesibilidad</h2>
+
+    <fieldset class="a11y-grupo">
+      <legend>Tamaño del texto</legend>
+      <div class="a11y-botones" role="group" aria-label="Tamaño del texto">
+        <button type="button" class="a11y-opcion" data-texto="100" aria-pressed="true" aria-label="Tamaño normal, 100 por ciento">A</button>
+        <button type="button" class="a11y-opcion" data-texto="112.5" aria-pressed="false" aria-label="Tamaño mediano, 112,5 por ciento">A+</button>
+        <button type="button" class="a11y-opcion" data-texto="125" aria-pressed="false" aria-label="Tamaño grande, 125 por ciento">A++</button>
+        <button type="button" class="a11y-opcion" data-texto="150" aria-pressed="false" aria-label="Tamaño muy grande, 150 por ciento">A+++</button>
+      </div>
+    </fieldset>
+
+    <div class="a11y-grupo">
+      <label for="vision">Visión del color</label>
+      <select id="vision">
+        <option value="normal">Colores estándar</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+      <p class="a11y-subtitulo">Vista previa de las categorías</p>
+      <ul class="a11y-preview">
+        <li><span class="chip chip--1"><span class="chip-icono" aria-hidden="true">🏙️</span> Asunción</span></li>
+        <li><span class="chip chip--2"><span class="chip-icono" aria-hidden="true">🌄</span> Oriental</span></li>
+        <li><span class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌵</span> Chaco</span></li>
+        <li><span class="chip chip--4"><span class="chip-icono" aria-hidden="true">🌊</span> Sur</span></li>
+      </ul>
+      <p class="a11y-nota">Cambia el color; el ícono y el texto se mantienen.</p>
+    </div>
+
+    <div class="a11y-grupo">
+      <label class="a11y-check">
+        <input type="checkbox" id="alto-contraste"> Alto contraste
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="espaciado"> Más espaciado entre letras y líneas
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="menos-movimiento"> Reducir movimiento
+        <span class="a11y-pulso" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <button type="button" class="btn btn-secundario a11y-reset" id="a11y-reset">Restablecer</button>
+    <p id="a11y-resumen" class="a11y-resumen">Texto 100 % · Paleta estándar · Contraste normal</p>
+  </div>
+
+  <p id="a11y-status" class="sr-only" role="status" aria-live="polite"></p>
+</div>
+        <a class="btn btn-primario" href="registro.html" >Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    
+<section class="contenedor seccion">
+  <h1>Festivales</h1>
+  <p class="intro">
+    Fiestas, ferias y eventos para organizar el viaje según el mes. Las fechas pueden
+    variar cada año: conviene confirmarlas con la organización antes de viajar.
+  </p>
+
+  <div class="tabla-scroll">
+    <table class="tabla">
+      <caption>Calendario de fiestas y eventos</caption>
+      <thead>
+        <tr>
+          <th scope="col">Mes</th>
+          <th scope="col">Evento</th>
+          <th scope="col">Lugar</th>
+          <th scope="col">Tipo</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+          <tr>
+            <th scope="row">Febrero</th>
+            <td>Carnaval de Encarnación</td>
+            <td>Encarnación</td>
+            <td>
+              <span class="chip chip--4 chip--inline">
+                <span class="chip-icono" aria-hidden="true">🎭</span>
+                Carnaval
+              </span>
+            </td>
+          </tr>
+        
+          <tr>
+            <th scope="row">Julio</th>
+            <td>Expo de Mariano Roque Alonso</td>
+            <td>Mariano Roque Alonso</td>
+            <td>
+              <span class="chip chip--1 chip--inline">
+                <span class="chip-icono" aria-hidden="true">🏛️</span>
+                Feria agroindustrial
+              </span>
+            </td>
+          </tr>
+        
+          <tr>
+            <th scope="row">Agosto</th>
+            <td>Fiesta Nacional de la Chipa</td>
+            <td>Coronel Bogado</td>
+            <td>
+              <span class="chip chip--4 chip--inline">
+                <span class="chip-icono" aria-hidden="true">🥐</span>
+                Gastronomía
+              </span>
+            </td>
+          </tr>
+        
+          <tr>
+            <th scope="row">Septiembre</th>
+            <td>Festival del Lago Ypacaraí</td>
+            <td>Ypacaraí</td>
+            <td>
+              <span class="chip chip--2 chip--inline">
+                <span class="chip-icono" aria-hidden="true">🎵</span>
+                Música
+              </span>
+            </td>
+          </tr>
+        
+          <tr>
+            <th scope="row">Septiembre</th>
+            <td>Rally del Chaco</td>
+            <td>Chaco</td>
+            <td>
+              <span class="chip chip--3 chip--inline">
+                <span class="chip-icono" aria-hidden="true">🏁</span>
+                Deporte
+              </span>
+            </td>
+          </tr>
+        
+          <tr>
+            <th scope="row">Diciembre</th>
+            <td>Peregrinación a Caacupé</td>
+            <td>Caacupé</td>
+            <td>
+              <span class="chip chip--2 chip--inline">
+                <span class="chip-icono" aria-hidden="true">⛪</span>
+                Religioso
+              </span>
+            </td>
+          </tr>
+        
+      </tbody>
+    </table>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <p class="footer-marca">Ruta <strong>Paraguaya</strong></p>
+        <p class="footer-texto">Turismo interno para descubrir el país de punta a punta.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <ul class="footer-lista">
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="itinerarios.html">Itinerarios</a></li>
+          <li><a href="gastronomia.html">Gastronomía</a></li>
+          <li><a href="festivales.html">Festivales</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-titulo">Accesibilidad</p>
+        <p class="footer-texto">Este sitio sigue las pautas WCAG 2.2 nivel AA. <a href="accesibilidad.html">Conocé cómo</a>.</p>
+      </div>
+    </div>
+    <div class="contenedor footer-creditos">
+      <p>Trabajo práctico final de Interacción Humano-Computadora · UAA · 2026</p>
+      <p>Iconografía vectorial propia (SVG) y datos turísticos de referencia aproximada.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/accesibilidad.js" defer></script>
+  
+</body>
+</html>

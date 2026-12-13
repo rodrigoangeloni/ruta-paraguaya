@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es" data-texto="100" data-vision="normal" data-contraste="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinos — Ruta Paraguaya</title>
+  <meta name="description" content="Ruta Paraguaya: destinos, itinerarios, gastronomía y festivales para recorrer el Paraguay.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/estilos.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="marca" href="index.html" aria-label="Ruta Paraguaya, ir al inicio">
+        <img src="static/img/logo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">Ruta <strong>Paraguaya</strong></span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="destinos.html" aria-current="page">Destinos</a></li>
+          <li><a href="itinerarios.html" >Itinerarios</a></li>
+          <li><a href="gastronomia.html" >Gastronomía</a></li>
+          <li><a href="festivales.html" >Festivales</a></li>
+          <li><a href="accesibilidad.html" >Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <div class="a11y">
+  <button type="button" id="a11y-toggle" class="btn btn-secundario" aria-expanded="false" aria-controls="a11y-panel">
+    <span aria-hidden="true">◎</span> Accesibilidad
+  </button>
+
+  <div id="a11y-panel" class="a11y-panel" hidden>
+    <h2 class="a11y-titulo">Opciones de accesibilidad</h2>
+
+    <fieldset class="a11y-grupo">
+      <legend>Tamaño del texto</legend>
+      <div class="a11y-botones" role="group" aria-label="Tamaño del texto">
+        <button type="button" class="a11y-opcion" data-texto="100" aria-pressed="true" aria-label="Tamaño normal, 100 por ciento">A</button>
+        <button type="button" class="a11y-opcion" data-texto="112.5" aria-pressed="false" aria-label="Tamaño mediano, 112,5 por ciento">A+</button>
+        <button type="button" class="a11y-opcion" data-texto="125" aria-pressed="false" aria-label="Tamaño grande, 125 por ciento">A++</button>
+        <button type="button" class="a11y-opcion" data-texto="150" aria-pressed="false" aria-label="Tamaño muy grande, 150 por ciento">A+++</button>
+      </div>
+    </fieldset>
+
+    <div class="a11y-grupo">
+      <label for="vision">Visión del color</label>
+      <select id="vision">
+        <option value="normal">Colores estándar</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+      <p class="a11y-subtitulo">Vista previa de las categorías</p>
+      <ul class="a11y-preview">
+        <li><span class="chip chip--1"><span class="chip-icono" aria-hidden="true">🏙️</span> Asunción</span></li>
+        <li><span class="chip chip--2"><span class="chip-icono" aria-hidden="true">🌄</span> Oriental</span></li>
+        <li><span class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌵</span> Chaco</span></li>
+        <li><span class="chip chip--4"><span class="chip-icono" aria-hidden="true">🌊</span> Sur</span></li>
+      </ul>
+      <p class="a11y-nota">Cambia el color; el ícono y el texto se mantienen.</p>
+    </div>
+
+    <div class="a11y-grupo">
+      <label class="a11y-check">
+        <input type="checkbox" id="alto-contraste"> Alto contraste
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="espaciado"> Más espaciado entre letras y líneas
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="menos-movimiento"> Reducir movimiento
+        <span class="a11y-pulso" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <button type="button" class="btn btn-secundario a11y-reset" id="a11y-reset">Restablecer</button>
+    <p id="a11y-resumen" class="a11y-resumen">Texto 100 % · Paleta estándar · Contraste normal</p>
+  </div>
+
+  <p id="a11y-status" class="sr-only" role="status" aria-live="polite"></p>
+</div>
+        <a class="btn btn-primario" href="registro.html" >Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    
+<section class="contenedor seccion">
+  <h1>Destinos</h1>
+  <p class="intro">
+    Doce lugares para conocer el país. Cada tarjeta indica la región, lo imperdible,
+    cómo llegar y la mejor época del año.
+  </p>
+
+  <div class="filtros" role="group" aria-label="Filtrar destinos por región">
+    <button type="button" class="filtro" data-region="todas" aria-pressed="true">Todas</button>
+    
+      <button type="button" class="filtro" data-region="Asunción" aria-pressed="false">
+        <span aria-hidden="true">🏙️</span> Asunción
+      </button>
+    
+      <button type="button" class="filtro" data-region="Oriental" aria-pressed="false">
+        <span aria-hidden="true">🌄</span> Oriental
+      </button>
+    
+      <button type="button" class="filtro" data-region="Chaco" aria-pressed="false">
+        <span aria-hidden="true">🌵</span> Chaco
+      </button>
+    
+      <button type="button" class="filtro" data-region="Sur" aria-pressed="false">
+        <span aria-hidden="true">🌊</span> Sur
+      </button>
+    
+  </div>
+  <p id="filtro-estado" class="sr-only" role="status" aria-live="polite"></p>
+
+  <div class="grid-3" id="lista-destinos">
+    
+    
+      <article class="tarjeta destino" data-region="Asunción">
+  <p class="chip chip--1">
+    <span class="chip-icono" aria-hidden="true">🏙️</span>
+    Asunción
+  </p>
+  
+  <h2>Asunción</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el Palacio de López, el Panteón de los Héroes y una vuelta por el Mercado 4</dd>
+    <dt>Cómo llegar</dt>
+    <dd>por aire (aeropuerto Silvio Pettirossi) o por las rutas PY01, PY02 y PY03</dd>
+    <dt>Mejor época</dt>
+    <dd>todo el año; para caminar, mejor de mayo a septiembre</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Areguá</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el cerro Kõi, los talleres de alfarería y la frutilla de la zona</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 30 km de Asunción por la ruta PY02</dd>
+    <dt>Mejor época</dt>
+    <dd>de junio a noviembre, por la temporada de frutilla</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>San Bernardino</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el lago Ypacaraí, la playa y los paseos en lancha</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 50 km de Asunción por la ruta PY02</dd>
+    <dt>Mejor época</dt>
+    <dd>de diciembre a marzo, para aprovechar el lago</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Sur">
+  <p class="chip chip--4">
+    <span class="chip-icono" aria-hidden="true">🌊</span>
+    Sur
+  </p>
+  
+  <h2>Encarnación</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>la playa San José, el Carnaval y las ruinas jesuíticas de Trinidad y Jesús de Tavarangüe</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 370 km de Asunción por la ruta PY01</dd>
+    <dt>Mejor época</dt>
+    <dd>de enero a febrero, por el Carnaval y la temporada de playa</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Ciudad del Este</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>los Saltos del Monday, la Triple Frontera y las compras</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 330 km de Asunción por la ruta PY02</dd>
+    <dt>Mejor época</dt>
+    <dd>de abril a octubre, con días más frescos</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Villarrica</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el cerro Tres Kandú, el centro histórico y la reserva del Ybytyruzú</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 170 km de Asunción por las rutas PY02 y PY08</dd>
+    <dt>Mejor época</dt>
+    <dd>de mayo a septiembre, para caminar y subir al cerro</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Caacupé</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>la Basílica de la Virgen y la peregrinación de diciembre</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 50 km de Asunción por la ruta PY02</dd>
+    <dt>Mejor época</dt>
+    <dd>en diciembre, por la fiesta del 8 de diciembre</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Parque Nacional Cerro Corá</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el cerro Corá, los senderos y el valor histórico del lugar</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 450 km de Asunción por las rutas PY03, PY08 y PY05</dd>
+    <dt>Mejor época</dt>
+    <dd>de mayo a septiembre, con menos calor y lluvia</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Laguna Blanca</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>la reserva natural y el avistamiento de aves</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 250 km de Asunción por la ruta PY03</dd>
+    <dt>Mejor época</dt>
+    <dd>de junio a octubre, para observar aves</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Chaco">
+  <p class="chip chip--3">
+    <span class="chip-icono" aria-hidden="true">🌵</span>
+    Chaco
+  </p>
+  
+  <h2>Filadelfia</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>las colonias menonitas, el museo y la gastronomía chaqueña</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 470 km de Asunción por la ruta PY09 (Transchaco)</dd>
+    <dt>Mejor época</dt>
+    <dd>de mayo a septiembre, fuera del calor extremo</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Chaco">
+  <p class="chip chip--3">
+    <span class="chip-icono" aria-hidden="true">🌵</span>
+    Chaco
+  </p>
+  
+  <h2>Bahía Negra</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el Pantanal, el río Paraguay y la naturaleza sin multitudes</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 800 km de Asunción por la ruta PY09 y camino al Pantanal, o por río y aire</dd>
+    <dt>Mejor época</dt>
+    <dd>de junio a octubre, en la temporada seca</dd>
+  </dl>
+</article>
+    
+      <article class="tarjeta destino" data-region="Oriental">
+  <p class="chip chip--2">
+    <span class="chip-icono" aria-hidden="true">🌄</span>
+    Oriental
+  </p>
+  
+  <h2>Salto del Guairá</h2>
+  <dl class="ficha">
+    <dt>Imperdible</dt>
+    <dd>el lago de Itaipú, la pesca y las playas de agua dulce</dd>
+    <dt>Cómo llegar</dt>
+    <dd>a unos 400 km de Asunción por la ruta PY03</dd>
+    <dt>Mejor época</dt>
+    <dd>de octubre a marzo, para la temporada de playa</dd>
+  </dl>
+</article>
+    
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <p class="footer-marca">Ruta <strong>Paraguaya</strong></p>
+        <p class="footer-texto">Turismo interno para descubrir el país de punta a punta.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <ul class="footer-lista">
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="itinerarios.html">Itinerarios</a></li>
+          <li><a href="gastronomia.html">Gastronomía</a></li>
+          <li><a href="festivales.html">Festivales</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-titulo">Accesibilidad</p>
+        <p class="footer-texto">Este sitio sigue las pautas WCAG 2.2 nivel AA. <a href="accesibilidad.html">Conocé cómo</a>.</p>
+      </div>
+    </div>
+    <div class="contenedor footer-creditos">
+      <p>Trabajo práctico final de Interacción Humano-Computadora · UAA · 2026</p>
+      <p>Iconografía vectorial propia (SVG) y datos turísticos de referencia aproximada.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/accesibilidad.js" defer></script>
+  
+  <script src="static/js/destinos.js" defer></script>
+
+</body>
+</html>

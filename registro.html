@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es" data-texto="100" data-vision="normal" data-contraste="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta — Ruta Paraguaya</title>
+  <meta name="description" content="Ruta Paraguaya: destinos, itinerarios, gastronomía y festivales para recorrer el Paraguay.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/estilos.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="marca" href="index.html" aria-label="Ruta Paraguaya, ir al inicio">
+        <img src="static/img/logo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">Ruta <strong>Paraguaya</strong></span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="destinos.html" >Destinos</a></li>
+          <li><a href="itinerarios.html" >Itinerarios</a></li>
+          <li><a href="gastronomia.html" >Gastronomía</a></li>
+          <li><a href="festivales.html" >Festivales</a></li>
+          <li><a href="accesibilidad.html" >Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <div class="a11y">
+  <button type="button" id="a11y-toggle" class="btn btn-secundario" aria-expanded="false" aria-controls="a11y-panel">
+    <span aria-hidden="true">◎</span> Accesibilidad
+  </button>
+
+  <div id="a11y-panel" class="a11y-panel" hidden>
+    <h2 class="a11y-titulo">Opciones de accesibilidad</h2>
+
+    <fieldset class="a11y-grupo">
+      <legend>Tamaño del texto</legend>
+      <div class="a11y-botones" role="group" aria-label="Tamaño del texto">
+        <button type="button" class="a11y-opcion" data-texto="100" aria-pressed="true" aria-label="Tamaño normal, 100 por ciento">A</button>
+        <button type="button" class="a11y-opcion" data-texto="112.5" aria-pressed="false" aria-label="Tamaño mediano, 112,5 por ciento">A+</button>
+        <button type="button" class="a11y-opcion" data-texto="125" aria-pressed="false" aria-label="Tamaño grande, 125 por ciento">A++</button>
+        <button type="button" class="a11y-opcion" data-texto="150" aria-pressed="false" aria-label="Tamaño muy grande, 150 por ciento">A+++</button>
+      </div>
+    </fieldset>
+
+    <div class="a11y-grupo">
+      <label for="vision">Visión del color</label>
+      <select id="vision">
+        <option value="normal">Colores estándar</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+      <p class="a11y-subtitulo">Vista previa de las categorías</p>
+      <ul class="a11y-preview">
+        <li><span class="chip chip--1"><span class="chip-icono" aria-hidden="true">🏙️</span> Asunción</span></li>
+        <li><span class="chip chip--2"><span class="chip-icono" aria-hidden="true">🌄</span> Oriental</span></li>
+        <li><span class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌵</span> Chaco</span></li>
+        <li><span class="chip chip--4"><span class="chip-icono" aria-hidden="true">🌊</span> Sur</span></li>
+      </ul>
+      <p class="a11y-nota">Cambia el color; el ícono y el texto se mantienen.</p>
+    </div>
+
+    <div class="a11y-grupo">
+      <label class="a11y-check">
+        <input type="checkbox" id="alto-contraste"> Alto contraste
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="espaciado"> Más espaciado entre letras y líneas
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="menos-movimiento"> Reducir movimiento
+        <span class="a11y-pulso" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <button type="button" class="btn btn-secundario a11y-reset" id="a11y-reset">Restablecer</button>
+    <p id="a11y-resumen" class="a11y-resumen">Texto 100 % · Paleta estándar · Contraste normal</p>
+  </div>
+
+  <p id="a11y-status" class="sr-only" role="status" aria-live="polite"></p>
+</div>
+        <a class="btn btn-primario" href="registro.html" aria-current="page">Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    
+<section class="contenedor seccion seccion--angosta">
+  <h1>Crear cuenta</h1>
+  <p class="intro">
+    Registrate para guardar tus itinerarios y recibir novedades. Los campos marcados con
+    <span class="req" aria-hidden="true">*</span> son obligatorios.
+  </p>
+
+  
+
+  <form class="formulario" data-modo="estatico" method="post" action="registro.html" novalidate>
+    <fieldset class="grupo-form">
+      <legend>Datos personales</legend>
+
+      <div class="campo ">
+        <label for="nombre">Nombre <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="nombre" name="nombre" value=""
+               autocomplete="given-name" required
+               >
+        
+      </div>
+
+      <div class="campo ">
+        <label for="apellido">Apellido <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="apellido" name="apellido" value=""
+               autocomplete="family-name" required
+               >
+        
+      </div>
+
+      <div class="campo ">
+        <label for="ci">Cédula de identidad <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="ci" name="ci" value=""
+               inputmode="numeric" placeholder="3.456.789" autocomplete="off" required
+               aria-describedby="ayuda-ci"
+               >
+        <p class="ayuda" id="ayuda-ci">Formato paraguayo: entre 5 y 8 dígitos, con o sin puntos (ejemplo: 3.456.789).</p>
+        
+      </div>
+
+      <div class="campo ">
+        <label for="fecha_nac">Fecha de nacimiento <span class="req" aria-hidden="true">*</span></label>
+        <input type="date" id="fecha_nac" name="fecha_nac" value=""
+               max="2026-12-13" autocomplete="bday" required
+               aria-describedby="ayuda-fecha_nac"
+               >
+        <p class="ayuda" id="ayuda-fecha_nac">Tenés que tener al menos 18 años.</p>
+        
+      </div>
+    </fieldset>
+
+    <fieldset class="grupo-form">
+      <legend>Contacto</legend>
+
+      <div class="campo ">
+        <label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" value=""
+               autocomplete="email" inputmode="email" required
+               >
+        
+      </div>
+
+      <div class="campo ">
+        <label for="telefono">Teléfono <span class="req" aria-hidden="true">*</span></label>
+        <input type="tel" id="telefono" name="telefono" value=""
+               autocomplete="tel" inputmode="tel" placeholder="+595 9xx xxx xxx" required
+               aria-describedby="ayuda-telefono"
+               >
+        <p class="ayuda" id="ayuda-telefono">Móvil: +595 9xx xxx xxx · Fijo nacional: 021, 061, 071 u otro prefijo.</p>
+        
+      </div>
+
+      <div class="campo ">
+        <label for="departamento">Departamento <span class="req" aria-hidden="true">*</span></label>
+        <select id="departamento" name="departamento" required
+                >
+          <option value="">Seleccioná tu departamento</option>
+          
+            <option value="Asunción" >Asunción</option>
+          
+            <option value="Alto Paraguay" >Alto Paraguay</option>
+          
+            <option value="Alto Paraná" >Alto Paraná</option>
+          
+            <option value="Amambay" >Amambay</option>
+          
+            <option value="Boquerón" >Boquerón</option>
+          
+            <option value="Caaguazú" >Caaguazú</option>
+          
+            <option value="Caazapá" >Caazapá</option>
+          
+            <option value="Canindeyú" >Canindeyú</option>
+          
+            <option value="Central" >Central</option>
+          
+            <option value="Concepción" >Concepción</option>
+          
+            <option value="Cordillera" >Cordillera</option>
+          
+            <option value="Guairá" >Guairá</option>
+          
+            <option value="Itapúa" >Itapúa</option>
+          
+            <option value="Misiones" >Misiones</option>
+          
+            <option value="Ñeembucú" >Ñeembucú</option>
+          
+            <option value="Paraguarí" >Paraguarí</option>
+          
+            <option value="Presidente Hayes" >Presidente Hayes</option>
+          
+            <option value="San Pedro" >San Pedro</option>
+          
+        </select>
+        
+      </div>
+
+      <div class="campo ">
+        <label for="direccion">Dirección <span class="opcional">(opcional)</span></label>
+        <input type="text" id="direccion" name="direccion" value=""
+               autocomplete="address-line1" maxlength="200" placeholder="Calle, número y barrio"
+               >
+        
+      </div>
+    </fieldset>
+
+    <fieldset class="grupo-form">
+      <legend>Seguridad</legend>
+
+      <div class="campo ">
+        <label for="password">Contraseña <span class="req" aria-hidden="true">*</span></label>
+        <input type="password" id="password" name="password" autocomplete="new-password" maxlength="128" required
+               aria-describedby="ayuda-password"
+               >
+        <p class="ayuda" id="ayuda-password">Mínimo 8 caracteres, con mayúscula, minúscula, número y símbolo.</p>
+        
+      </div>
+
+      <div class="campo ">
+        <label for="password2">Repetir contraseña <span class="req" aria-hidden="true">*</span></label>
+        <input type="password" id="password2" name="password2" autocomplete="new-password" maxlength="128" required
+               >
+        
+      </div>
+    </fieldset>
+
+    <div class="campo campo--check ">
+      <label class="check" for="terminos">
+        <input type="checkbox" id="terminos" name="terminos" required
+               
+               >
+        <span>
+          Acepto los términos y el <a href="#aviso-datos">aviso de datos personales</a>.
+          <span class="req" aria-hidden="true">*</span>
+        </span>
+      </label>
+      
+    </div>
+
+    <button class="btn btn-primario btn-ancho" type="submit">Crear cuenta</button>
+  </form>
+
+  <div class="aviso" id="aviso-datos">
+    <h2>Aviso de datos personales</h2>
+    <p>
+      Los datos que ingresás se usan únicamente para crear y gestionar tu cuenta de
+      demostración en Ruta Paraguaya. No se comparten con terceros. Proyecto académico de la
+      UAA; podés solicitar la baja escribiendo al equipo del proyecto. Marco legal: Ley
+      6534/2020 de protección de datos personales.
+    </p>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <p class="footer-marca">Ruta <strong>Paraguaya</strong></p>
+        <p class="footer-texto">Turismo interno para descubrir el país de punta a punta.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <ul class="footer-lista">
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="itinerarios.html">Itinerarios</a></li>
+          <li><a href="gastronomia.html">Gastronomía</a></li>
+          <li><a href="festivales.html">Festivales</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-titulo">Accesibilidad</p>
+        <p class="footer-texto">Este sitio sigue las pautas WCAG 2.2 nivel AA. <a href="accesibilidad.html">Conocé cómo</a>.</p>
+      </div>
+    </div>
+    <div class="contenedor footer-creditos">
+      <p>Trabajo práctico final de Interacción Humano-Computadora · UAA · 2026</p>
+      <p>Iconografía vectorial propia (SVG) y datos turísticos de referencia aproximada.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/accesibilidad.js" defer></script>
+  
+  <script src="static/js/registro.js" defer></script>
+
+</body>
+</html>

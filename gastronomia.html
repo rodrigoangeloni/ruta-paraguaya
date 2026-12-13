@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es" data-texto="100" data-vision="normal" data-contraste="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gastronomía — Ruta Paraguaya</title>
+  <meta name="description" content="Ruta Paraguaya: destinos, itinerarios, gastronomía y festivales para recorrer el Paraguay.">
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/estilos.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="contenedor header-inner">
+      <a class="marca" href="index.html" aria-label="Ruta Paraguaya, ir al inicio">
+        <img src="static/img/logo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">Ruta <strong>Paraguaya</strong></span>
+      </a>
+
+      <nav class="nav-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="destinos.html" >Destinos</a></li>
+          <li><a href="itinerarios.html" >Itinerarios</a></li>
+          <li><a href="gastronomia.html" aria-current="page">Gastronomía</a></li>
+          <li><a href="festivales.html" >Festivales</a></li>
+          <li><a href="accesibilidad.html" >Accesibilidad</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-acciones">
+        <div class="a11y">
+  <button type="button" id="a11y-toggle" class="btn btn-secundario" aria-expanded="false" aria-controls="a11y-panel">
+    <span aria-hidden="true">◎</span> Accesibilidad
+  </button>
+
+  <div id="a11y-panel" class="a11y-panel" hidden>
+    <h2 class="a11y-titulo">Opciones de accesibilidad</h2>
+
+    <fieldset class="a11y-grupo">
+      <legend>Tamaño del texto</legend>
+      <div class="a11y-botones" role="group" aria-label="Tamaño del texto">
+        <button type="button" class="a11y-opcion" data-texto="100" aria-pressed="true" aria-label="Tamaño normal, 100 por ciento">A</button>
+        <button type="button" class="a11y-opcion" data-texto="112.5" aria-pressed="false" aria-label="Tamaño mediano, 112,5 por ciento">A+</button>
+        <button type="button" class="a11y-opcion" data-texto="125" aria-pressed="false" aria-label="Tamaño grande, 125 por ciento">A++</button>
+        <button type="button" class="a11y-opcion" data-texto="150" aria-pressed="false" aria-label="Tamaño muy grande, 150 por ciento">A+++</button>
+      </div>
+    </fieldset>
+
+    <div class="a11y-grupo">
+      <label for="vision">Visión del color</label>
+      <select id="vision">
+        <option value="normal">Colores estándar</option>
+        <option value="deuteranopia">Deuteranopia</option>
+        <option value="protanopia">Protanopia</option>
+        <option value="tritanopia">Tritanopia</option>
+      </select>
+      <p class="a11y-subtitulo">Vista previa de las categorías</p>
+      <ul class="a11y-preview">
+        <li><span class="chip chip--1"><span class="chip-icono" aria-hidden="true">🏙️</span> Asunción</span></li>
+        <li><span class="chip chip--2"><span class="chip-icono" aria-hidden="true">🌄</span> Oriental</span></li>
+        <li><span class="chip chip--3"><span class="chip-icono" aria-hidden="true">🌵</span> Chaco</span></li>
+        <li><span class="chip chip--4"><span class="chip-icono" aria-hidden="true">🌊</span> Sur</span></li>
+      </ul>
+      <p class="a11y-nota">Cambia el color; el ícono y el texto se mantienen.</p>
+    </div>
+
+    <div class="a11y-grupo">
+      <label class="a11y-check">
+        <input type="checkbox" id="alto-contraste"> Alto contraste
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="espaciado"> Más espaciado entre letras y líneas
+      </label>
+      <label class="a11y-check">
+        <input type="checkbox" id="menos-movimiento"> Reducir movimiento
+        <span class="a11y-pulso" aria-hidden="true"></span>
+      </label>
+    </div>
+
+    <button type="button" class="btn btn-secundario a11y-reset" id="a11y-reset">Restablecer</button>
+    <p id="a11y-resumen" class="a11y-resumen">Texto 100 % · Paleta estándar · Contraste normal</p>
+  </div>
+
+  <p id="a11y-status" class="sr-only" role="status" aria-live="polite"></p>
+</div>
+        <a class="btn btn-primario" href="registro.html" >Registrarse</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    
+<section class="contenedor seccion">
+  <h1>Gastronomía</h1>
+  <p class="intro">
+    Diez platos y bebidas para probar en el camino. Cada ficha indica la región, los
+    ingredientes principales y dónde encontrarlos.
+  </p>
+
+  <div class="grid-3">
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Sopa paraguaya</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>harina de maíz, queso, cebolla y leche</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en cualquier mesa, sobre todo los domingos</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Chipa</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>almidón de mandioca, queso, huevo y manteca</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en panaderías y puestos de ruta</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Chipa guasu</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>choclo, queso, cebolla y leche</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en asados y reuniones familiares</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Mbejú</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>almidón de mandioca, queso y manteca</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en el desayuno o la merienda</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Vori vori</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>pollo y bolitas de harina de maíz</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en los días frescos, como plato principal</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--3">
+          <span class="chip-icono" aria-hidden="true">🌵</span>
+          Chaco
+        </p>
+        <h2>Kure&#39;í</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>carne de cerdo y mandioca</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en el asado del fin de semana</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--4">
+          <span class="chip-icono" aria-hidden="true">🌊</span>
+          Sur
+        </p>
+        <h2>Surubí</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>pescado de río, limón y sal</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>a orillas del río Paraguay y del Paraná</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--1">
+          <span class="chip-icono" aria-hidden="true">🏙️</span>
+          Asunción
+        </p>
+        <h2>Tereré</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>yerba mate, agua fría y hierbas</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>todo el día, especialmente en verano</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--1">
+          <span class="chip-icono" aria-hidden="true">🏙️</span>
+          Asunción
+        </p>
+        <h2>Cocido</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>yerba mate, leche y azúcar</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>en el desayuno o la merienda</dd>
+        </dl>
+      </article>
+    
+      <article class="tarjeta">
+        <p class="chip chip--2">
+          <span class="chip-icono" aria-hidden="true">🌄</span>
+          Oriental
+        </p>
+        <h2>Dulce de mamón</h2>
+        <dl class="ficha">
+          <dt>Ingredientes</dt>
+          <dd>mamón y azúcar</dd>
+          <dt>Dónde probarlo</dt>
+          <dd>como postre casero</dd>
+        </dl>
+      </article>
+    
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <p class="footer-marca">Ruta <strong>Paraguaya</strong></p>
+        <p class="footer-texto">Turismo interno para descubrir el país de punta a punta.</p>
+      </div>
+      <nav aria-label="Enlaces del pie">
+        <ul class="footer-lista">
+          <li><a href="destinos.html">Destinos</a></li>
+          <li><a href="itinerarios.html">Itinerarios</a></li>
+          <li><a href="gastronomia.html">Gastronomía</a></li>
+          <li><a href="festivales.html">Festivales</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-titulo">Accesibilidad</p>
+        <p class="footer-texto">Este sitio sigue las pautas WCAG 2.2 nivel AA. <a href="accesibilidad.html">Conocé cómo</a>.</p>
+      </div>
+    </div>
+    <div class="contenedor footer-creditos">
+      <p>Trabajo práctico final de Interacción Humano-Computadora · UAA · 2026</p>
+      <p>Iconografía vectorial propia (SVG) y datos turísticos de referencia aproximada.</p>
+    </div>
+  </footer>
+
+  <script src="static/js/accesibilidad.js" defer></script>
+  
+</body>
+</html>
