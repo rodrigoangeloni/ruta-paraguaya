@@ -125,7 +125,10 @@
       if (!abrir) toggle.focus();
     } else if (tecla === "r") {
       evento.preventDefault();
-      window.location.assign("/registro");
+      var enlaceRegistro = document.querySelector('a[href*="registro"]');
+      window.location.assign(
+        enlaceRegistro ? enlaceRegistro.getAttribute("href") : "/registro"
+      );
     }
   });
 
